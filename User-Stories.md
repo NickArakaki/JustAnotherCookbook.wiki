@@ -182,7 +182,7 @@
         * I can remove images on my posted Recipes
             * So that if my visual aides are causing more confusion than helping, I can easily remove them
 
-## Follow (Bonus Feature: CRD)
+## Followers (Bonus Feature: CRD)
 
 ### Viewing Users I am Following
 * As a logged in User, I want to be able to find a list of users that I am following
