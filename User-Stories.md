@@ -186,7 +186,7 @@
 
 ### Viewing Users I am Following
 * As a logged in User, I want to be able to find a list of users that I am following
-    * When I'm on the `/follwoing` page:
+    * When I'm on the `/following` page:
         * I want to be able to see a list of users that I am currently following
 
 ### Viewing Followers
