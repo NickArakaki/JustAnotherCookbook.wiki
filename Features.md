@@ -22,13 +22,13 @@ JustAnotherCookbook, a recipe sharing app, is a website for users to share recip
 ## Tags
 * Logged in users can add Tags to their Recipes
 * Logged in users can Remove Tags from their Recipes
-* Users can find other Recipies using the same tags, by clicking on the tag names
-
-# Future Features
+* Users can find other Recipes using the same tags, by clicking on the tag names
 
 ## Likes
 * Logged in users can like and unlike Recipes
 * Logged in users can see a list of all their likes Recipes
+
+# Future Features
 
 ## Following
 * Logged in users can follow and unfollow other users.
