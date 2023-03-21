@@ -1,4 +1,5 @@
 
-![JustAnotherCookbookSchema](https://user-images.githubusercontent.com/115119760/226651673-8b54fff8-1d80-4970-ae82-652302121d44.png)
+![JustAnotherCookbookSchema](https://user-images.githubusercontent.com/115119760/226667993-f5cef325-7965-40cf-aa30-8db0d9a67e01.png)
+
 
 
