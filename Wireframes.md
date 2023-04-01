@@ -1,7 +1,8 @@
 # Wireframes
 
 ## Styling Choices
-* 
+* fonts: Lora, open sans
+* colors: coral, #fef9f8, white
 
 ## Signup Page
 ![TrivetSignUp](https://user-images.githubusercontent.com/115119760/226501608-5e78dd68-86a7-4a43-96fc-97c9f3b8cd04.png)
